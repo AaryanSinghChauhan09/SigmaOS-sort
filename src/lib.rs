@@ -46,7 +46,7 @@ fn compare(a: &str, b: &str, opts: &SortOpts) -> std::cmp::Ordering {
     } else {
         (a.to_string(), b.to_string())
     };
-    let ord = if opts.numeric {
+    if opts.numeric {
         let na = parse_num(&ka);
         let nb = parse_num(&kb);
         na.partial_cmp(&nb).unwrap_or(std::cmp::Ordering::Equal)
@@ -60,8 +60,7 @@ fn compare(a: &str, b: &str, opts: &SortOpts) -> std::cmp::Ordering {
         ka.to_lowercase().cmp(&kb.to_lowercase())
     } else {
         ka.cmp(&kb)
-    };
-    ord
+    }
 }
 
 fn key_of(s: &str, field: usize, opts: &SortOpts) -> String {
