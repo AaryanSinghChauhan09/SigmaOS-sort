@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - sort(1)-compatible line sorter
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-sort-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
