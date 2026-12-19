@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sort-maintenance
-description: Maintain SigmaOS-sort (system): sort(1)-compatible line sorter
+description: "Maintain SigmaOS-sort (system): sort(1)-compatible line sorter"
 ---
 
 # SigmaOS-sort Maintenance & Parity Skill
